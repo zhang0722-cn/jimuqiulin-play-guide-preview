@@ -20,6 +20,8 @@
     main { padding:clamp(18px,4vw,48px) 14px 90px; }
     .stage { width:min(860px,100%); margin:0 auto; background:#fff; box-shadow:0 16px 60px rgba(55,42,23,.14); line-height:0; }
     .stage img { display:block; width:100%; height:auto; }
+    .stage .page { content-visibility:auto; contain-intrinsic-size:auto 1920px; }
+    .stage .page:last-child { contain-intrinsic-size:auto 522px; }
     .tip { margin:18px auto 0; color:#7b7265; font-size:12px; line-height:1.8; text-align:center; }
     .zoom { position:fixed; right:18px; bottom:18px; z-index:15; display:flex; align-items:center; gap:4px; padding:6px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.92); box-shadow:0 8px 28px rgba(55,42,23,.16); backdrop-filter:blur(12px); }
     .zoom button { width:34px; height:34px; border:0; border-radius:50%; background:transparent; color:var(--ink); font-size:18px; cursor:pointer; }
@@ -40,20 +42,20 @@
   </header>
   <main>
     <div class="stage" id="stage">
-      <img loading="eager" decoding="async" width="2251" height="4001" src="./assets/pages/page-01.jpg?v=20261126-151510" alt="木有设计公众号版三 第1页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-02.jpg?v=20261126-151510" alt="木有设计公众号版三 第2页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-03.gif?v=20261126-151510" alt="木有设计公众号版三 第3页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-04.jpg?v=20261126-151510" alt="木有设计公众号版三 第4页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-05.jpg?v=20261126-151510" alt="木有设计公众号版三 第5页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-06.gif?v=20261126-151510" alt="木有设计公众号版三 第6页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-07.jpg?v=20261126-151510" alt="木有设计公众号版三 第7页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-08.jpg?v=20261126-151510" alt="木有设计公众号版三 第8页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-09.jpg?v=20261126-151510" alt="木有设计公众号版三 第9页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-10.jpg?v=20261126-151510" alt="木有设计公众号版三 第10页">
-      <img loading="lazy" decoding="async" width="2251" height="4001" src="./assets/pages/page-11.jpg?v=20261126-151510" alt="木有设计公众号版三 第11页">
-      <img loading="lazy" decoding="async" width="2251" height="1088" src="./assets/pages/page-12.jpg?v=20261126-151510" alt="木有设计公众号版三 第12页">
+      <div class="page"><img loading="eager" decoding="async" width="1080" height="1920" src="./assets/pages/page-01.jpg?v=20261126-152425" alt="木有设计公众号版三 第1页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-02.jpg?v=20261126-152425" alt="木有设计公众号版三 第2页"></div>
+      <div class="page"><img class="animated-page" loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-03.jpg?v=20261126-152425" data-poster="./assets/pages/page-03.jpg?v=20261126-152425" data-gif="./assets/pages/page-03.gif?v=20261126-152425" alt="木有设计公众号版三 第3页动图"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-04.jpg?v=20261126-152425" alt="木有设计公众号版三 第4页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-05.jpg?v=20261126-152425" alt="木有设计公众号版三 第5页"></div>
+      <div class="page"><img class="animated-page" loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-06.jpg?v=20261126-152425" data-poster="./assets/pages/page-06.jpg?v=20261126-152425" data-gif="./assets/pages/page-06.gif?v=20261126-152425" alt="木有设计公众号版三 第6页动图"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-07.jpg?v=20261126-152425" alt="木有设计公众号版三 第7页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-08.jpg?v=20261126-152425" alt="木有设计公众号版三 第8页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-09.jpg?v=20261126-152425" alt="木有设计公众号版三 第9页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-10.jpg?v=20261126-152425" alt="木有设计公众号版三 第10页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="1920" src="./assets/pages/page-11.jpg?v=20261126-152425" alt="木有设计公众号版三 第11页"></div>
+      <div class="page"><img loading="lazy" decoding="async" width="1080" height="522" src="./assets/pages/page-12.jpg?v=20261126-152425" alt="木有设计公众号版三 第12页"></div>
     </div>
-    <p class="tip">共 12 页，按顺序无缝连续阅读<br>第 3、6 页为动态 GIF · 静态长图尺寸 1,080 × 21,642 px<br>更新于 2026-11-26 15:15</p>
+    <p class="tip">共 12 页，按顺序无缝连续阅读<br>第 3、6 页进入视野时播放 GIF · 静态长图尺寸 1,080 × 21,642 px<br>更新于 2026-11-26 15:24</p>
   </main>
   <div class="zoom" aria-label="缩放控制">
     <button type="button" id="minus" aria-label="缩小">−</button>
@@ -68,6 +70,18 @@
     const progress=document.getElementById('progress');
     function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=`${max>0?Math.min(100,scrollY/max*100):0}%`;}
     addEventListener('scroll',updateProgress,{passive:true});addEventListener('resize',updateProgress);updateProgress();
+  
+    const animatedPages=document.querySelectorAll('.animated-page');
+    if(animatedPages.length){
+      const pageObserver=new IntersectionObserver(entries=>{
+        entries.forEach(entry=>{
+          const img=entry.target;
+          const target=entry.isIntersecting?img.dataset.gif:img.dataset.poster;
+          if(img.getAttribute('src')!==target){img.src=target;}
+        });
+      },{rootMargin:'1000px 0px'});
+      animatedPages.forEach(img=>pageObserver.observe(img));
+    }
   </script>
 </body>
 </html>
